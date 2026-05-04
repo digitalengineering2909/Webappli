@@ -1,0 +1,26 @@
+# PHP / Laravel
+DigitalNeww/digitalnew/vendor/
+DigitalNeww/digitalnew/node_modules/
+DigitalNeww/digitalnew/public/storage
+DigitalNeww/digitalnew/storage/*.key
+DigitalNeww/digitalnew/.env
+DigitalNeww/digitalnew/public/hot
+DigitalNeww/digitalnew/public/build
+DigitalNeww/digitalnew/.phpunit.result.cache
+DigitalNeww/digitalnew/auth.json
+
+# .NET
+DigitalNeww.Api/bin/
+DigitalNeww.Api/obj/
+DigitalNeww.Api/Properties/launchSettings.json
+.vs/
+*.user
+*.suo
+
+# Local PHP Binaries
+php8/
+php8.zip
+
+# OS Files
+.DS_Store
+Thumbs.db
